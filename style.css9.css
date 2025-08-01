@@ -1,0 +1,36 @@
+.faq {
+  max-width: 600px;
+  margin: auto;
+  padding: 2rem;
+  font-family: sans-serif;
+  background-color: #f9f9fc;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.faq h2 {
+  text-align: center;
+  color: #333;
+}
+
+.faq ul {
+  list-style: none;
+  padding: 0;
+}
+
+.faq li {
+  margin-bottom: 1.5rem;
+}
+
+.question {
+  font-weight: bold;
+  color: #1e2a78;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.answer {
+  color: #444;
+  margin: 0;
+  line-height: 1.6;
+}
